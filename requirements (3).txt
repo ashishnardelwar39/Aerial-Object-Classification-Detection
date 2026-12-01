@@ -1,0 +1,10 @@
+streamlit
+tensorflow
+numpy
+pandas
+pillow
+matplotlib
+scikit-learn
+ultralytics
+opencv-python-headless   
+# only needed for the optional YOLOv8 part

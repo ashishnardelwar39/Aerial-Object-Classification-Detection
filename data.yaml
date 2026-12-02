@@ -1,0 +1,8 @@
+# Edit `path` to where you unzipped object_detection_Dataset. Check class order against your label files!
+path: object_detection_Dataset
+train: train/images
+val: valid/images
+test: test/images
+names:
+  0: bird
+  1: drone

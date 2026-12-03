@@ -16,8 +16,19 @@ YOLO_WEIGHTS = "runs/bird_drone/weights/best.pt"
 
 @st.cache_resource
 def load_classifier():
-    from tensorflow import keras
-    return keras.models.load_model("models/drone_classifier.keras")
+
+    model_path = "models/drone_classifier.keras"
+
+    if not os.path.exists(model_path):
+        st.error("Model file not found!")
+        st.stop()
+
+    model = tf.keras.models.load_model(
+        model_path,
+        compile=False
+    )
+
+    return model
 
 @st.cache_resource
 def load_yolo():
